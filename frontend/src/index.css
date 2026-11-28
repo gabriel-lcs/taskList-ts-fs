@@ -28,8 +28,12 @@
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
     --text: #d4d7db;
     --text-h: #f3f4f6;
     --bg: #16171d;
@@ -37,8 +41,6 @@
     --code-bg: #1f2028;
     --shadow:
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
   #social .button-icon {
     filter: invert(1) brightness(2);
   }
@@ -47,12 +49,29 @@
     color: #08060d;
   }
 
+  #btnEditar {
+    background-color: #bee3f8;
+    border-color: #e5e4e7;
+  }
+
   #divEditando{
     background-color: #31323a;
   }
 
   #btnSalvar, #btnCancelar{
     border-color: #e5e4e7;
+  }
+
+  input, select {
+    background-color: #1f2028;
+    color: var(--text);
+    border-color: var(--border);
+  }
+
+  .submit-button, .theme-toggle {
+    background-color: #2e303a;
+    color: var(--text);
+    border-color: var(--border);
   }
 }
 
